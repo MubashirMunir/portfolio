@@ -50,7 +50,7 @@ class AppStrings {
 
   static const String servicesEyebrow = 'Services';
   static const String servicesTitle = 'Everything you need to launch a polished Flutter product.';
-  static const String servicesDescription = 'From mobile apps to CRM Omni Channel dashboards, I focus on reusable components, Provider-friendly state, clean architecture, and responsive user experiences.';
+  static const String servicesDescription = 'From mobile apps to CRM Omni Channel dashboards, I focus on reusable components, friendly states, clean architecture, and responsive user experiences.';
 
   static const String serviceMobileTitle = 'Flutter Mobile Apps';
   static const String serviceMobileDescription = 'High-quality Android and iOS apps with smooth flows, API integration, authentication, maps, payments, and notifications.';
@@ -65,7 +65,7 @@ class AppStrings {
   static const String serviceWebHighlightThree = 'Admin Panels';
 
   static const String serviceSaasTitle = 'SaaS Product Builder';
-  static const String serviceSaasDescription = 'Complete SaaS foundations with roles, subscriptions, teams, workflows, reporting, settings, and scalable module structure.';
+  static const String serviceSaasDescription = 'Complete product foundations with roles, subscriptions, teams, workflows, reporting, settings, and scalable module structure.';
   static const String serviceSaasHighlightOne = 'MVP Launch';
   static const String serviceSaasHighlightTwo = 'Roles';
   static const String serviceSaasHighlightThree = 'Subscriptions';

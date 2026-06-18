@@ -89,7 +89,7 @@ class DesktopNavigationItems extends StatelessWidget {
     return Row(
       children: AppData.navigationItems.map((item) {
         return Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 3),
+          padding: const EdgeInsets.symmetric(horizontal: 0),
           child: NavigationButton(
             label: item.title,
             isSelected: item.sectionKey == controller.selectedSectionKey,
